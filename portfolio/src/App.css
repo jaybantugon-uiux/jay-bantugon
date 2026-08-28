@@ -10,13 +10,13 @@
    NAVBAR
 ─────────────────────────────────────────── */
 .navbar {
-    background-color: #0F0F0F;
+    background-color: var(--navbar-bg);
     position: fixed;
     top: 0;
     left: 50%;
     transform: translateX(-50%);
     width: calc(100% - 12.5rem);
-    max-width: 400px;
+    max-width: 440px;
     height: 50px;
     z-index: 100;
     display: flex;
@@ -42,7 +42,7 @@
 }
 
 .navbar-links a {
-    color: #ffffff;
+    color: var(--navbar-text);
     text-decoration: none;
     font-size: 0.9rem;
     font-family: DM Sans;
@@ -51,7 +51,7 @@
 }
 
 .navbar-links a:hover {
-    color: #D4AF37;
+    color: var(--accent);
 }
 
 /* ── Link wrapper that holds icon + text ── */
@@ -62,33 +62,58 @@
     cursor: pointer;
     position: relative;
     white-space: nowrap;
+    color: var(--navbar-text);
+}
+
+.navbar-link-inner span {
+    color: var(--navbar-text);
 }
 
 /* Icon sits left of the label */
 .navbar-link-icon {
     display: inline-flex;
     align-items: center;
-    color: #D4AF37;
+    color: var(--accent);
     flex-shrink: 0;
 }
 
-/* Active state — gold tint on the link text too */
+/* Active state */
 .navbar-link-active span,
 .navbar-link-active a {
-    color: #D4AF37;
+    color: var(--accent);
+}
+
+/* ── Theme toggle button ── */
+.navbar-theme-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--navbar-text);
+    padding: 0;
+    opacity: 0.7;
+    transition: opacity 0.2s ease, color 0.2s ease;
+    flex-shrink: 0;
+}
+
+.navbar-theme-btn:hover {
+    opacity: 1;
+    color: var(--accent);
 }
 
 @media (max-width: 1024px) {
     .navbar {
         width: calc(100% - 6rem);
-        max-width: 380px;
+        max-width: 420px;
     }
 }
 
 @media (max-width: 768px) {
     .navbar {
         width: calc(100% - 3rem);
-        max-width: 360px;
+        max-width: 400px;
         height: 45px;
         margin-top: 1.25rem;
     }
@@ -110,7 +135,7 @@
         height: 42px;
         margin-top: 1rem;
         border-radius: 14px;
-        padding: 0 0.25rem 0 0.25rem;
+        padding: 0 0.5rem;
     }
 
     .navbar-links {
@@ -123,7 +148,6 @@
         font-size: 0.72rem;
     }
 
-    /* Hide icons on very small screens to save space */
     .navbar-link-icon {
         display: none;
     }
@@ -132,7 +156,6 @@
         gap: 0;
     }
 
-    /* Shrink logo on mobile */
     .navbar-logo-btn svg {
         width: 22px;
         height: 22px;
@@ -143,12 +166,12 @@
    FOOTER
 ─────────────────────────────────────────── */
 .footer {
-    background-color: #121212;
+    background-color: var(--bg);
 }
 
 .footer-divider {
     height: 1px;
-    background-color: #555555;
+    background-color: var(--border);
     margin-bottom: 4rem;
 }
 
@@ -173,14 +196,14 @@
     font-size: 1.3rem;
     font-weight: 700;
     font-family: DM Sans, Inter;
-    color: #ffffff;
+    color: var(--text-primary);
     margin: 0;
 }
 
 .footer-bio-text {
     font-size: 0.95rem;
     font-family: DM Sans, Inter;
-    color: #a0a0a0;
+    color: var(--text-muted);
     line-height: 1.6;
     margin: 0;
 }
@@ -189,7 +212,7 @@
     font-size: 0.9rem;
     font-weight: 600;
     font-family: DM Sans, Inter;
-    color: #a0a0a0;
+    color: var(--text-muted);
     margin: 0;
     text-transform: capitalize;
 }
@@ -208,7 +231,7 @@
 }
 
 .footer-list a {
-    color: #a0a0a0;
+    color: var(--text-muted);
     text-decoration: none;
     font-size: 0.9rem;
     font-family: DM Sans, Inter;
@@ -216,16 +239,15 @@
 }
 
 .footer-list a:hover {
-    color: #D4AF37;
+    color: var(--accent);
 }
 
-/* Button-style footer links */
 .footer-link-btn {
     background: none;
     border: none;
     padding: 0;
     margin: 0;
-    color: #a0a0a0;
+    color: var(--text-muted);
     text-decoration: none;
     font-size: 0.9rem;
     font-family: DM Sans, Inter;
@@ -235,17 +257,16 @@
 }
 
 .footer-link-btn:hover {
-    color: #D4AF37;
+    color: var(--accent);
 }
 
-/* Links with no page yet */
 .footer-link-muted {
     cursor: default;
     opacity: 0.4;
 }
 
 .footer-link-muted:hover {
-    color: #a0a0a0;
+    color: var(--text-muted);
 }
 
 @media (max-width: 1024px) {

@@ -189,11 +189,10 @@ function DesignsRUs() {
           </h1>
           <p className="cs-hero-desc">
             Designs R' Us is an interior design firm that manages multiple active
-            projects across architecture and interior work. The company lacked a
-            unified system — tasks lived in email threads, project timelines were
-            tracked in personal notebooks, and clients had no visibility into
-            progress. I designed and built a full project management platform to
-            replace that fragmented workflow.
+            projects across architecture and interior work. The company did not have
+            a shared system. Tasks were tracked in email threads, timelines were
+            written in personal notebooks, and clients had no way to check progress.
+            I designed and built a full project management platform to replace that workflow.
           </p>
           <motion.div
             className="cs-hero-meta"
@@ -269,16 +268,14 @@ function DesignsRUs() {
             <PhaseBlock
               subLabel="CONTEXT"
               title="A company that had outgrown manual tracking."
-              body="Design R Us handles architectural drawings, interior renovations, and construction-related work — three to five projects a quarter, each running three months or more. That volume had outgrown the spreadsheets and email threads holding it together."
+              body="Design R Us handles architectural drawings, interior renovations, and construction-related work. The company runs three to five projects per quarter, each lasting three months or more. That volume had outgrown the spreadsheets and email threads holding it together."
               visual={<img src={UnderstandImg} alt="Team using the system" className="cs-visual-img" loading="lazy" />}
             />
-
-            <motion.div className="cs-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
 
             <PhaseBlock
               subLabel="PROBLEM"
               title="The work had grown. The tracking hadn't."
-              body="Every added project multiplied the number of places a status could go stale. Documentation was hard to manage, equipment was hard to locate, and there was no standardized way to know a project had actually been accepted and signed off."
+              body="Every added project created more places where a status could go out of date. Documentation was hard to manage, equipment was hard to locate, and there was no standard way to confirm that a project had been accepted and signed off."
               flip
               visual={
                 <StackedRows
@@ -330,12 +327,10 @@ function DesignsRUs() {
               }
             />
 
-            <motion.div className="cs-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
-
             <PhaseBlock
               subLabel="RESPONDENTS"
               title="30 people, close to the actual work."
-              body="Participants were chosen because their roles connect directly to project planning, task coordination, and communication — the exact areas the system needed to improve."
+              body="Participants were chosen because their roles connect directly to project planning, task coordination, and communication. These are the exact areas the system needed to improve."
               statsVariant
               flip
               visual={
@@ -366,7 +361,7 @@ function DesignsRUs() {
             <PhaseBlock
               subLabel="THE GAP"
               title="The data existed. Nothing tied it together."
-              body="No shared record connected a task, a piece of equipment, or an expense back to the project — or the person waiting on it. Reporting stayed manual because there was nothing automatic to report from."
+              body="No shared record connected a task, a piece of equipment, or an expense back to the project or the person waiting on it. Reporting stayed manual because there was nothing automatic to report from."
               visual={
                 <motion.div
                   className="cs-objective-card"
@@ -380,9 +375,9 @@ function DesignsRUs() {
                     Develop an efficient, user-friendly project management platform
                     that streamlines business processes, file management, project
                     monitoring, tools and equipment tracking, and purchase order
-                    management for Design R Us — evaluated against ISO/IEC 25010:2023
-                    for functional suitability, performance efficiency, interaction
-                    capability, and reliability.
+                    management for Design R Us. The system was evaluated against
+                    ISO/IEC 25010:2023 for functional suitability, performance
+                    efficiency, interaction capability, and reliability.
                   </p>
                 </motion.div>
               }
@@ -432,12 +427,10 @@ function DesignsRUs() {
               }
             />
 
-            <motion.div className="cs-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
-
             <PhaseBlock
               subLabel="MODULES"
               title="Five modules, one connected record."
-              body="Task Management, Project Monitoring, Equipment Monitoring, and Expense Liquidation all follow the same shape: someone submits or requests, someone else approves or flags, and the status updates everywhere at once."
+              body="Task Management, Project Monitoring, Equipment Monitoring, and Expense Liquidation all follow the same pattern. Someone submits or requests, someone else approves or flags, and the status updates everywhere at once."
               flip
               visual={
                 <StackedRows
@@ -472,8 +465,6 @@ function DesignsRUs() {
               body="The Dashboard surfaces active projects, recent activity, notifications, and financial summaries in one view. Expense Liquidation lets users submit daily expenditures with attached receipts, File Management backs every upload to Google Drive automatically, and Equipment Monitoring tracks tool availability and maintenance status across projects."
               visual={<img src={DesignImg} alt="Dashboard screen" className="cs-visual-img" loading="lazy" />}
             />
-
-            <motion.div className="cs-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
 
             <PhaseBlock
               subLabel="PROJECT SETUP FLOW"
@@ -510,7 +501,7 @@ function DesignsRUs() {
             <PhaseBlock
               subLabel="RESULTS"
               title='Median "Agree" across every criterion.'
-              body="End-users and IT/system development experts evaluated the finished system separately against ISO/IEC 25010:2023, using a 4-point scale. Expert reviewers confirmed the system met technical benchmarks for performance, security, and maintainability — interface polish was the clearest area flagged for the next iteration."
+              body="End-users and IT/system development experts evaluated the finished system separately against ISO/IEC 25010:2023, using a 4-point scale. Expert reviewers confirmed the system met technical benchmarks for performance, security, and maintainability. Interface polish was the main area flagged for the next iteration."
               visual={
                 <motion.div
                   className="cs-sus-list"

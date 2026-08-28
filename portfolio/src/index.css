@@ -1,11 +1,61 @@
-
+/* ── Light mode tokens (default) ── */
 :root {
-  background-color: #121212;
-  color: #ffffff;
+  --bg:           #f5f4f0;
+  --bg-surface:   #eceae4;
+  --bg-raised:    #e2e0d8;
+  --bg-sunken:    #d8d6ce;
+  --border:       #c8c5bc;
+  --border-subtle:#d8d6ce;
+  --text-primary: #1a1916;
+  --text-muted:   #6b6860;
+  --text-faint:   #9c9a94;
+  --accent:       #b8922a;
+  --accent-hover: #a07820;
+  --navbar-bg:    #1a1916;
+  --navbar-text:  #f5f4f0;  --invert-label: #1a1916;
+  --invert-label-bg: #f5f4f0;
+
+  background-color: var(--bg);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ── Dark mode tokens ── */
+[data-theme="dark"] {
+  --bg:           #121212;
+  --bg-surface:   #1a1a1a;
+  --bg-raised:    #222222;
+  --bg-sunken:    #2a2a2a;
+  --border:       #555555;
+  --border-subtle:#2a2a2a;
+  --text-primary: #ffffff;
+  --text-muted:   #a0a0a0;
+  --text-faint:   #555555;
+  --accent:       #D4AF37;
+  --accent-hover: #e0c060;
+  --navbar-bg:    #f5f4f0;
+  --navbar-text:  #1a1916;
+  --invert-label: #0F0F0F;
+  --invert-label-bg: #ffffff;
 }
 
 @keyframes spin {
   to { transform: rotate(360deg); }
+}
+
+/* ── Global transition for theme swap ── */
+*, *::before, *::after {
+  transition: background-color 0.3s ease,
+              border-color 0.3s ease,
+              color 0.3s ease;
+}
+
+/* Exclude transitions that would conflict with animations */
+.home-title,
+.skills-track,
+motion,
+[class*="motion"] {
+  transition: none;
 }
 
 body {
@@ -14,23 +64,14 @@ body {
   box-sizing: border-box;
 }
 
-/* Tablet */
 @media (max-width: 1024px) {
-  body {
-    padding: 0 3rem;
-  }
+  body { padding: 0 3rem; }
 }
 
-/* Mobile large */
 @media (max-width: 768px) {
-  body {
-    padding: 0 1.5rem;
-  }
+  body { padding: 0 1.5rem; }
 }
 
-/* Mobile small */
 @media (max-width: 480px) {
-  body {
-    padding: 0 1rem;
-  }
+  body { padding: 0 1rem; }
 }

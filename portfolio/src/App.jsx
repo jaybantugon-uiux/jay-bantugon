@@ -17,7 +17,7 @@ function PageFallback() {
   return (
     <div style={{
       minHeight: '100vh',
-      background: '#121212',
+      background: 'var(--bg)',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
@@ -25,8 +25,8 @@ function PageFallback() {
       <div style={{
         width: 32,
         height: 32,
-        border: '2px solid #2a2a2a',
-        borderTopColor: '#D4AF37',
+        border: '2px solid var(--border-subtle)',
+        borderTopColor: 'var(--accent)',
         borderRadius: '50%',
         animation: 'spin 0.7s linear infinite',
       }} />

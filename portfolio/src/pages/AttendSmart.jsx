@@ -275,11 +275,11 @@ function SpeedCard() {
       <div className="as-legend" style={{ marginTop: '0.75rem', marginBottom: '1.25rem' }}>
         <div className="as-legend-item">
           <span className="as-legend-dot as-legend-dot--manual" />
-          Manual — trending down as classes adopted taps
+          Manual, trending down as classes adopted taps
         </div>
         <div className="as-legend-item">
           <span className="as-legend-dot as-legend-dot--nfc" />
-          NFC — flat, near-instant from week one
+          NFC, flat and near-instant from week one
         </div>
       </div>
 
@@ -433,11 +433,9 @@ function AttendSmart() {
             <PhaseBlock
               subLabel="CONTEXT"
               title="A routine that hadn't changed in decades."
-              body="Most classrooms still take attendance the same way they did before smartphones existed — a logbook passed row to row, or a teacher calling names aloud while 30 to 40 students wait. It's a small tax paid every single period, and it compounds across a school day, a semester, a school year."
+              body="Most classrooms still take attendance the same way they did before smartphones existed. A logbook gets passed row to row, or a teacher calls names aloud while 30 to 40 students wait. It is a small cost paid every single period, and it adds up across a school day, a semester, and a school year."
               visual={<img src={UnderstandImg} alt="Roll call being replaced by a digital dashboard" className="cs-visual-img" loading="lazy" />}
             />
-
-            <motion.div className="cs-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
 
             <PhaseBlock
               subLabel="PROBLEM"
@@ -468,7 +466,7 @@ function AttendSmart() {
             <PhaseBlock
               subLabel="METHOD"
               title="A time-motion study, not just interviews."
-              body="Because the core problem was time lost to a routine, the study had to measure that routine directly — not just ask people how they felt about it. Classroom observation set the baseline; interviews and a short survey filled in the why."
+              body="Because the core problem was time lost to a routine, the study had to measure that routine directly rather than just ask people how they felt about it. Classroom observation set the baseline. Interviews and a short survey filled in the reasons."
               extra={
                 <ul className="cs-bullet-list">
                   <li>Sat in on and timed roll call across small, medium, and large class sections.</li>
@@ -479,12 +477,10 @@ function AttendSmart() {
               visual={<BarChart />}
             />
 
-            <motion.div className="cs-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
-
             <PhaseBlock
               subLabel="RESPONDENTS"
-              title="26 people, split across the people who take attendance and the people who live with the record."
-              body="Participants were chosen so the study covered both ends of the process: the people calling roll every day, and the people who'd eventually depend on the record it produced."
+              title="26 people, covering both sides of the process."
+              body="Participants were chosen to cover both ends of attendance tracking: the people calling roll every day, and the people who depend on the record it produces."
               statsVariant
               flip
               visual={
@@ -509,15 +505,15 @@ function AttendSmart() {
             <PhaseBlock
               subLabel="THE GAP"
               title="Attendance was being recorded. It just wasn't being seen."
-              body="The data existed, on paper, every day. What was missing was a way to move it from a classroom logbook to anyone who needed it — instantly, and without a second round of manual entry. The gap wasn't recording attendance; it was surfacing it in time to matter."
+              body="Attendance data existed on paper every day. What was missing was a way to move it from a classroom logbook to anyone who needed it, instantly, and without a second round of manual entry. The problem was not recording attendance. It was making that record available in time to be useful."
               visual={
                 <motion.div className="cs-objective-card" variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewport}>
                   <span className="cs-objective-label">STUDY OBJECTIVES</span>
                   <p className="cs-objective-body">
                     Design a tap-in system that logs attendance the moment a student arrives,
-                    gives faculty a live view of who's present, and gives admins a same-day,
-                    searchable record — evaluated for how much time it actually saves and how
-                    reliably it captures every tap.
+                    gives faculty a live view of who is present, and gives admins a same-day
+                    searchable record. The system was evaluated for how much time it saves
+                    and how reliably it captures every tap.
                   </p>
                 </motion.div>
               }
@@ -535,7 +531,7 @@ function AttendSmart() {
             <PhaseBlock
               subLabel="ACCESS MODEL"
               title="Three roles, one shared record."
-              body="Every tap writes to a single source of truth. What each role sees is scoped to what they're responsible for — students confirm their own tap, faculty see their classroom, admins see the building."
+              body="Every tap writes to a single record. What each role sees is limited to what they are responsible for. Students confirm their own tap. Faculty see their classroom. Admins see the whole building."
               visual={
                 <motion.div
                   className="cs-role-grid"
@@ -558,12 +554,10 @@ function AttendSmart() {
               }
             />
 
-            <motion.div className="cs-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
-
             <PhaseBlock
               subLabel="MODULES"
               title="Three modules, one motion: tap, confirm, record."
-              body="NFC Tap-In, Live Dashboard, and Attendance Reports all trace back to the same event — a card touching a reader — so nothing needs to be entered twice."
+              body="NFC Tap-In, Live Dashboard, and Attendance Reports all start from the same event: a card touching a reader. Nothing needs to be entered twice."
               flip
               visual={
                 <StackedRows
@@ -589,11 +583,9 @@ function AttendSmart() {
             <PhaseBlock
               subLabel="SCREENS"
               title="One dashboard, built to be glanced at, not read."
-              body="The faculty dashboard surfaces who's present, who's late, and who's missing at a glance — no scrolling through a list to find a name. The tap-in screen gives students a one-second confirmation instead of silence, so nobody's left wondering if it worked."
+              body="The faculty dashboard shows who is present, who is late, and who is missing at a glance, with no need to scroll through a list. The tap-in screen gives students a quick confirmation so they always know their tap was recorded."
               visual={<img src={DesignImg} alt="AttendSmart tap-in confirmation and faculty dashboard" className="cs-visual-img" loading="lazy" />}
             />
-
-            <motion.div className="cs-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
 
             <PhaseBlock
               subLabel="TAP-IN FLOW"
@@ -630,7 +622,7 @@ function AttendSmart() {
               style={{ marginBottom: '2.5rem' }}
             >
               <span className="cs-sub-label">RESULTS</span>
-              <h2 className="cs-block-title">Roll call dropped from minutes to seconds — and taps rarely failed.</h2>
+              <h2 className="cs-block-title">Roll call went from minutes to seconds, and taps almost never failed.</h2>
               <p className="cs-block-body">
                 The prototype was tested with the same faculty and students observed during research,
                 running simulated tap-ins against the timed baseline from the study.

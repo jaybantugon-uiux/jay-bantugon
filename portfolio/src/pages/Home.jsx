@@ -280,12 +280,12 @@ function Home() {
           viewport={viewport}
         >
           <p>
-            I'm Jay — a UI/UX designer who spends more time in user interviews than in Figma.
-            Below are three products I shaped end to end, from research through shipped screens.
+            I'm Jay, an aspiring UI/UX designer who spends more time in user interviews than in Figma.
+            Below are three projects I shaped from research through final screens.
           </p>
-          <h6>03 — case studies</h6>
-          <h6>2022 - 2026 — active practice</h6>
-          <h6>open — for work</h6>
+          <h6>03 case studies</h6>
+          <h6>2022 to 2026 active practice</h6>
+          <h6>open for work</h6>
         </motion.div>
       </div>
 
@@ -335,8 +335,6 @@ function Home() {
           </motion.div>
         </ProjectCard>
 
-        <motion.div className="projects-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
-
         {/* Project 2: ATTENDSMART */}
         <ProjectCard className="alternate">
           <motion.div className="project-image" variants={slideLeft} initial="hidden" whileInView="visible" viewport={viewport}>
@@ -350,7 +348,7 @@ function Home() {
             </div>
             <h2 className="project-name">ATTENDSMART</h2>
             <p className="project-description">
-              An NFC-based attendance system for schools — students tap in, faculty get live dashboards, and the paper logbook finally retires.
+              An NFC-based attendance system for schools. Students tap in, faculty get live dashboards, and the paper logbook is gone.
             </p>
             <div className="project-info">
               <div className="info-item">
@@ -370,8 +368,6 @@ function Home() {
           </motion.div>
         </ProjectCard>
 
-        <motion.div className="projects-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
-
         {/* Project 3: CANDY */}
         <ProjectCard>
           <motion.div className="project-content" variants={slideLeft} initial="hidden" whileInView="visible" viewport={viewport}>
@@ -382,7 +378,7 @@ function Home() {
             </div>
             <h2 className="project-name">CANDY</h2>
             <p className="project-description">
-              A hotel discovery app focused on trust signals at the moment of booking — real amenity photos, transparent pricing, and a room finder that filters by mood, not just star rating.
+              A hotel discovery app focused on trust at the moment of booking. Real amenity photos, transparent pricing, and a room finder that filters by mood, not just star rating.
             </p>
             <div className="project-info">
               <div className="info-item">
@@ -404,8 +400,6 @@ function Home() {
             <ProjectImage src={Candy} alt="CANDY" to="/candy" />
           </motion.div>
         </ProjectCard>
-
-        <motion.div className="projects-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
       </div>
 
       {/* ── SKILLS CAROUSEL ── */}

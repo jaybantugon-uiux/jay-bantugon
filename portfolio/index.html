@@ -52,6 +52,13 @@
     </noscript>
   </head>
   <body>
+    <!-- Apply saved theme before first paint to avoid flash -->
+    <script>
+      (function() {
+        var t = localStorage.getItem('theme') || 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

@@ -156,7 +156,7 @@ function CompassChart() {
       viewport={viewport}
     >
       <span className="cs-sub-label">CONFIDENCE</span>
-      <p className="as-chart-title">Trust rating by screen — plotted like a travel compass</p>
+      <p className="as-chart-title">Trust rating by screen, plotted like a travel compass</p>
 
       <div className="candy-compass-wrap">
         <svg width="260" height="260" viewBox="-10 -10 260 280" style={{ overflow: 'visible' }}>
@@ -233,7 +233,7 @@ function CompassChart() {
             Typical OTA flow
           </div>
           <p className="candy-compass-note">
-            "True north" — the needle settles on real amenity photos, the signal testers trusted most.
+            The needle points to real amenity photos, which was the signal testers trusted most.
           </p>
         </div>
       </div>
@@ -370,10 +370,7 @@ function Candy() {
             A hotel discovery app built on trust signals, not star ratings.
           </h1>
           <p className="cs-hero-desc">
-            Candy is a hotel booking app for the moment right before someone commits — the scroll
-            where a listing photo, a price, or a room description either earns confidence or loses
-            it. Real amenity photos, transparent pricing, and a mood-based room finder replace the
-            guesswork most booking apps leave to the guest.
+            Candy is a hotel booking app designed for the moment right before someone commits. It is the point where a listing photo, a price, or a room description either builds confidence or loses it. Real amenity photos, transparent pricing, and a mood-based room finder replace the guesswork most booking apps leave to the guest.
           </p>
           <motion.div className="cs-hero-meta" variants={staggerContainer(0.1, 0.4)} initial="hidden" animate="visible">
             {[
@@ -427,16 +424,14 @@ function Candy() {
             <PhaseBlock
               subLabel="CONTEXT"
               title="A star rating doesn't tell you what the room actually looks like."
-              body="Most booking apps optimize for browsing — endless listings, aggregate scores, stock-style photography. But the moment that actually decides a booking is narrower: does this specific room look like what's promised, and is the price on the button the price you'll pay. That moment is where most apps go quiet."
+              body="Most booking apps are built for browsing, with endless listings, aggregate scores, and generic photography. But the moment that actually decides a booking is much smaller: does this specific room look like what is promised, and is the price shown the price you will actually pay. That moment is where most apps stop helping."
               visual={<img src={UnderstandImg} alt="Person comparing hotel amenity photos before booking" className="cs-visual-img" loading="lazy" />}
             />
-
-            <motion.div className="cs-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
 
             <PhaseBlock
               subLabel="PROBLEM"
               title="Guests weren't unsure about hotels. They were unsure about the listing."
-              body="Star ratings average out experiences that don't apply to the room being booked. Listing photos are often stock or years old. And prices shown on the search page rarely match the price at checkout, once fees are added."
+              body="Star ratings average out experiences that do not apply to the specific room being booked. Listing photos are often stock images or years out of date. And prices shown on the search page rarely match what you see at checkout once fees are added."
               flip
               visual={
                 <StackedRows
@@ -462,7 +457,7 @@ function Candy() {
             <PhaseBlock
               subLabel="METHOD"
               title="A teardown of existing apps, paired with real booking sessions."
-              body="Because the problem lived in a specific moment of the flow, the research had to watch that moment happen — not just ask about it afterward. A comparative teardown set the baseline against existing OTA apps; think-aloud booking sessions showed where hesitation actually occurred."
+              body="Because the problem lived in a specific moment of the flow, the research had to watch that moment happen rather than just ask about it afterward. A review of existing booking apps set the baseline. Think-aloud booking sessions showed where hesitation actually occurred."
               extra={
                 <ul className="cs-bullet-list">
                   <li>Audited five booking apps for how each handled photos, pricing, and filters.</li>
@@ -480,12 +475,10 @@ function Candy() {
               }
             />
 
-            <motion.div className="cs-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
-
             <PhaseBlock
               subLabel="FINDING"
               title="Hesitation clustered around three screens, not the whole flow."
-              body="Travelers moved through search results quickly. They slowed down — and second-guessed themselves — at the amenity photos, the price breakdown, and the room selection step. Fixing those three screens mattered more than redesigning the whole app."
+              body="Travelers moved quickly through search results. They slowed down and second-guessed themselves at the amenity photos, the price breakdown, and the room selection step. Fixing those three screens mattered more than redesigning the whole app."
               flip
               visual={
                 <StackedRows
@@ -510,15 +503,15 @@ function Candy() {
             <PhaseBlock
               subLabel="THE GAP"
               title="The information existed. It just wasn't shown at the moment it was needed."
-              body="Hotels already had real photos, real fee structures, and real room details somewhere in their systems. The gap wasn't missing data — it was that none of it surfaced at the three screens where travelers were actually deciding whether to trust the booking."
+              body="Hotels already had real photos, real fee structures, and real room details in their systems. The problem was not missing data. It was that none of it appeared at the three screens where travelers were deciding whether to trust the booking."
               visual={
                 <motion.div className="cs-objective-card" variants={fadeUp} initial="hidden" whileInView="visible" viewport={viewport}>
                   <span className="cs-objective-label">STUDY OBJECTIVES</span>
                   <p className="cs-objective-body">
                     Design a booking flow that surfaces real amenity photos, an all-in price before
-                    checkout, and a room finder that matches how a traveler wants to feel — not just
-                    how many stars a hotel has — evaluated by whether it reduced hesitation at the
-                    three screens research identified.
+                    checkout, and a room finder that matches how a traveler wants to feel, not just
+                    how many stars a hotel has. Success was measured by whether it reduced hesitation
+                    at the three screens identified during research.
                   </p>
                 </motion.div>
               }
@@ -536,7 +529,7 @@ function Candy() {
             <PhaseBlock
               subLabel="TRUST MODEL"
               title="Three pillars, mapped directly to the three points of hesitation."
-              body="Instead of a general redesign, each pillar was scoped to fix exactly one moment research flagged — so every design decision traced back to a specific hesitation, not a general assumption about 'trust.'"
+              body="Instead of a general redesign, each pillar was scoped to fix exactly one moment research flagged. Every design decision traced back to a specific hesitation point, not a general assumption about trust."
               visual={
                 <motion.div
                   className="cs-role-grid"
@@ -548,7 +541,7 @@ function Candy() {
                   {[
                     { name: 'Real Photos',         desc: 'User- and property-verified amenity images, no stock'       },
                     { name: 'Transparent Pricing',  desc: 'All-in price shown at search, not just at checkout'        },
-                    { name: 'Mood-Based Finder',    desc: 'Filters by feel — quiet, social, scenic — not star count'  },
+                    { name: 'Mood-Based Finder',    desc: 'Filters by feel: quiet, social, or scenic, not star count'  },
                   ].map(({ name, desc }) => (
                     <motion.div key={name} className="cs-role-card" variants={staggerItem}>
                       <span className="cs-role-name">{name}</span>
@@ -559,12 +552,10 @@ function Candy() {
               }
             />
 
-            <motion.div className="cs-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
-
             <PhaseBlock
               subLabel="BOOKING FLOW"
               title="Every pillar shows up before the tap, not after it."
-              body="Search, listing, and checkout each carry one trust signal forward, so the price and photos a traveler sees never change on them later in the flow."
+              body="Search, listing, and checkout each carry one trust signal forward, so the price and photos a traveler sees at the start are the same ones they see at the end."
               flip
               visual={
                 <StackedRows
@@ -590,16 +581,14 @@ function Candy() {
             <PhaseBlock
               subLabel="SCREENS"
               title="A room finder that asks how you want to feel, not just where you want to stay."
-              body="The mood filter replaces a star-rating slider with tags like quiet, social, and scenic, pulled from the same verified photo and amenity data shown on the listing page — so the filter and the listing never contradict each other."
+              body="The mood filter replaces a star-rating slider with tags like quiet, social, and scenic. These tags are pulled from the same verified photo and amenity data shown on the listing page, so the filter and the listing always match."
               visual={<img src={DesignImg} alt="Candy mood-based room finder and amenity photo grid" className="cs-visual-img" loading="lazy" />}
             />
-
-            <motion.div className="cs-divider" variants={fadeIn} initial="hidden" whileInView="visible" viewport={viewport} />
 
             <PhaseBlock
               subLabel="PRICE BREAKDOWN"
               title="Three lines, shown once, never revised."
-              body="The price a traveler sees at search is the exact structure carried through to checkout — nothing new appears at the last step."
+              body="The price a traveler sees at search is the exact structure carried through to checkout. Nothing new appears at the last step."
               flip
               visual={
                 <StackedRows
@@ -630,10 +619,10 @@ function Candy() {
               style={{ marginBottom: '2.5rem' }}
             >
               <span className="cs-sub-label">RESULTS</span>
-              <h2 className="cs-block-title">Trust went up at every hesitation point research flagged.</h2>
+              <h2 className="cs-block-title">Trust improved at every hesitation point research identified.</h2>
               <p className="cs-block-body">
                 The prototype was tested with returning think-aloud participants, comparing their
-                confidence at each of the three flagged screens against the original OTA-style flow.
+                confidence at each of the three flagged screens against the original booking app flow.
               </p>
             </motion.div>
 
