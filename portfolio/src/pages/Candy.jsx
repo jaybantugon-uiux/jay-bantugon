@@ -348,24 +348,6 @@ function Candy() {
       {/* ── HERO ── */}
       <section className="cs-hero">
         <motion.div className="cs-hero-left" variants={slideLeft} initial="hidden" animate="visible" transition={{ delay: 0.1 }}>
-          <p className="cs-breadcrumb">
-            <Link to="/" className="cs-breadcrumb-link">Home</Link>
-            {' / '}
-            <Link
-              to="/"
-              className="cs-breadcrumb-link"
-              onClick={() => setTimeout(() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' }), 350)}
-            >
-              Projects
-            </Link>
-            {' / '}
-            <span>Candy</span>
-          </p>
-          <div className="cs-hero-tags">
-            <span className="tag">Mobile app</span>
-            <span className="tag">Travel</span>
-            <span className="tag">Booking</span>
-          </div>
           <h1 className="cs-hero-title">
             A hotel discovery app built on trust signals, not star ratings.
           </h1>

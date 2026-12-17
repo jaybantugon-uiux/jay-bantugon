@@ -171,18 +171,6 @@ function DesignsRUs() {
           animate="visible"
           transition={{ delay: 0.1 }}
         >
-          <p className="cs-breadcrumb">
-            <Link to="/" className="cs-breadcrumb-link">Home</Link>
-            {' / '}
-            <Link to="/" className="cs-breadcrumb-link" onClick={() => setTimeout(() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' }), 350)}>Projects</Link>
-            {' / '}
-            <span>Designs R' Us</span>
-          </p>
-          <div className="cs-hero-tags">
-            <span className="tag">PMS</span>
-            <span className="tag">Web app</span>
-            <span className="tag">Dashboard</span>
-          </div>
           <h1 className="cs-hero-title">
             A web-based project management system for an architectural &amp; interior
             design company.

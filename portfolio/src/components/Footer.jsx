@@ -31,11 +31,11 @@ function Footer() {
 
     return (
         <footer className="footer">
-            <div className="footer-divider"></div>
-            <div className="footer-content">
+            <div className="footer-inner">
 
-                <div className="footer-section footer-bio">
-                    <Logo size={36} />
+                {/* Bio */}
+                <div className="footer-section">
+                    <Logo size={34} />
                     <h3 className="footer-name">Jay Louis Bantugon</h3>
                     <p className="footer-bio-text">
                         UI/UX designer focused on turning messy workflows into calm, useable systems.
@@ -43,7 +43,7 @@ function Footer() {
                 </div>
 
                 {/* Site */}
-                <div className="footer-section footer-links">
+                <div className="footer-section">
                     <h4 className="footer-section-title">Site</h4>
                     <ul className="footer-list">
                         <li>
@@ -56,7 +56,7 @@ function Footer() {
                                 Projects
                             </button>
                         </li>
-                        <li id="resume">
+                        <li>
                             <button className="footer-link-btn" onClick={openResume}>
                                 Resume
                             </button>
@@ -65,44 +65,50 @@ function Footer() {
                 </div>
 
                 {/* Work */}
-                <div className="footer-section footer-links">
+                <div className="footer-section">
                     <h4 className="footer-section-title">Work</h4>
                     <ul className="footer-list">
                         <li>
-                            <Link to="/designs-rus" className="footer-link-btn">
-                                Designs R' Us
-                            </Link>
+                            <Link to="/designs-rus" className="footer-link-btn">Designs R' Us</Link>
                         </li>
                         <li>
-                            <Link to="/attendsmart" className="footer-link-btn">
-                                AttendSmart
-                            </Link>
+                            <Link to="/attendsmart" className="footer-link-btn">AttendSmart</Link>
                         </li>
                         <li>
-                            <Link to="/candy" className="footer-link-btn">
-                                Candy
-                            </Link>
-                        </li>                    </ul>
+                            <Link to="/candy" className="footer-link-btn">Candy</Link>
+                        </li>
+                    </ul>
                 </div>
 
                 {/* Contact */}
-                <div id="contacts" className="footer-section footer-contact">
+                <div id="contacts" className="footer-section">
                     <h4 className="footer-section-title">Contact</h4>
                     <ul className="footer-list">
                         <li>
-                            <span className="footer-link-btn footer-link-muted">jaylouisbantugon@gmail.com</span>
+                            <span className="footer-link-muted">jaylouisbantugon@gmail.com</span>
                         </li>
                         <li>
-                            <span className="footer-link-btn footer-link-muted">+63 951 030 6070</span>
+                            <span className="footer-link-muted">+63 954 284 1340</span>
                         </li>
                         <li>
-                            <a href="https://www.linkedin.com/in/jay-louis-bantugon-a86482283" target="_blank" rel="noopener noreferrer">
+                            <a
+                                href="https://www.linkedin.com/in/jay-louis-bantugon-a86482283"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="footer-link-btn"
+                            >
                                 LinkedIn
                             </a>
                         </li>
                     </ul>
                 </div>
 
+            </div>
+
+            <div className="footer-bottom">
+                <span className="footer-copyright">
+                    © {new Date().getFullYear()} Jay Louis Bantugon. All rights reserved.
+                </span>
             </div>
         </footer>
     );

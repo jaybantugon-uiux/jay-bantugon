@@ -1,77 +1,94 @@
-/* ── Light mode tokens (default) ── */
+/* ── Design System tokens ── */
 :root {
-  --bg:           #f5f4f0;
-  --bg-surface:   #eceae4;
-  --bg-raised:    #e2e0d8;
-  --bg-sunken:    #d8d6ce;
-  --border:       #c8c5bc;
-  --border-subtle:#d8d6ce;
-  --text-primary: #1a1916;
-  --text-muted:   #6b6860;
-  --text-faint:   #9c9a94;
-  --accent:       #b8922a;
-  --accent-hover: #a07820;
-  --navbar-bg:    #1a1916;
-  --navbar-text:  #f5f4f0;  --invert-label: #1a1916;
-  --invert-label-bg: #f5f4f0;
+  /* Surfaces */
+  --surface-page:    #FFFFFF;
+  --surface-panel:   #FEFEFE;
 
-  background-color: var(--bg);
-  color: var(--text-primary);
-  transition: background-color 0.3s ease, color 0.3s ease;
-}
+  /* Text */
+  --text-default:    #2D2D2D;
+  --text-muted:      #666666;
+  --text-section:    #137BC5;
+  --text-meta:       #939393;
 
-/* ── Dark mode tokens ── */
-[data-theme="dark"] {
-  --bg:           #121212;
-  --bg-surface:   #1a1a1a;
-  --bg-raised:    #222222;
-  --bg-sunken:    #2a2a2a;
-  --border:       #555555;
-  --border-subtle:#2a2a2a;
-  --text-primary: #ffffff;
-  --text-muted:   #a0a0a0;
-  --text-faint:   #555555;
-  --accent:       #D4AF37;
-  --accent-hover: #e0c060;
-  --navbar-bg:    #f5f4f0;
-  --navbar-text:  #1a1916;
-  --invert-label: #0F0F0F;
-  --invert-label-bg: #ffffff;
+  /* Accent / actions */
+  --accent:          #4EA0ED;
+  --action-primary:  #1769B0;
+  --action-primary-hover: #125a95;
+
+  /* Borders */
+  --border:          #E0E0E0;
+  --border-subtle:   #EBEBEB;
+
+  /* Résumé panel */
+  --panel-shadow:    2px 3px 3px 0 rgba(121, 121, 121, 0.25);
+
+  /* Navbar */
+  --navbar-bg:       #2D2D2D;
+  --navbar-text:     #FFFFFF;
+
+  /* Spacing scale */
+  --space-2:   2px;
+  --space-6:   6px;
+  --space-7:   7px;
+  --space-8:   8px;
+  --space-10:  10px;
+  --space-12:  12px;
+  --space-16:  16px;
+  --space-18:  18px;
+  --space-20:  20px;
+  --space-22:  22px;
+  --space-24:  24px;
+  --space-32:  32px;
+  --space-35:  35px;
+  --space-40:  40px;
+  --space-64:  64px;
+  --space-80:  80px;
+  --space-100: 100px;
+  --space-128: 128px;
+
+  /* Corner radii */
+  --radius-control:     12px;
+  --radius-hero-action: 16px;
+  --radius-media:       15px;
+  --radius-nav-shell:   20px;
+
+  background-color: var(--surface-page);
+  color: var(--text-default);
 }
 
 @keyframes spin {
   to { transform: rotate(360deg); }
 }
 
-/* ── Global transition for theme swap ── */
-*, *::before, *::after {
-  transition: background-color 0.3s ease,
-              border-color 0.3s ease,
-              color 0.3s ease;
-}
-
-/* Exclude transitions that would conflict with animations */
-.home-title,
-.skills-track,
-motion,
-[class*="motion"] {
-  transition: none;
-}
-
 body {
   margin: 0;
-  padding: 0 6.25rem;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+*, *::before, *::after {
   box-sizing: border-box;
 }
 
-@media (max-width: 1024px) {
-  body { padding: 0 3rem; }
+/* ── Global page wrapper — centers all content ── */
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
 }
 
-@media (max-width: 768px) {
-  body { padding: 0 1.5rem; }
+/* ── Content width wrapper used by projects, about, footer ── */
+.content-wrap {
+  width: 100%;
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 0 var(--space-24);
+  box-sizing: border-box;
 }
 
-@media (max-width: 480px) {
-  body { padding: 0 1rem; }
+@media (max-width: 600px) {
+  .content-wrap {
+    padding: 0 var(--space-16);
+  }
 }

@@ -354,24 +354,6 @@ function AttendSmart() {
       {/* ── HERO ── */}
       <section className="cs-hero">
         <motion.div className="cs-hero-left" variants={slideLeft} initial="hidden" animate="visible" transition={{ delay: 0.1 }}>
-          <p className="cs-breadcrumb">
-            <Link to="/" className="cs-breadcrumb-link">Home</Link>
-            {' / '}
-            <Link
-              to="/"
-              className="cs-breadcrumb-link"
-              onClick={() => setTimeout(() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' }), 350)}
-            >
-              Projects
-            </Link>
-            {' / '}
-            <span>AttendSmart</span>
-          </p>
-          <div className="cs-hero-tags">
-            <span className="tag">NFC</span>
-            <span className="tag">Web app</span>
-            <span className="tag">Mobile app</span>
-          </div>
           <h1 className="cs-hero-title">
             An NFC-based attendance system that gets schools out of the paper logbook.
           </h1>
