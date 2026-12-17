@@ -576,6 +576,10 @@
     .cs-hero-meta { grid-template-columns: 1fr; }
     .cs-stats-grid { grid-template-columns: 1fr; }
     .cs-role-grid { grid-template-columns: 1fr; }
+    .cs-hero-title { font-size: clamp(1.2rem, 5vw, 1.8rem); }
+    .cs-block-title { font-size: clamp(1rem, 4.5vw, 1.4rem); }
+    .cs-phase { padding-top: 2rem; padding-bottom: 2.5rem; }
+    .cs-phase-label { margin-bottom: 1.5rem; }
 }
 
 /* ═══════════════════════════════════════════

@@ -1,13 +1,6 @@
 /* ───────────────────────────────────────────
    HERO
-   Layout from reference:
-   - White bg, no stripes for now
-   - padding-top clears the fixed navbar
-   - Consistent left/right padding matches the rest of the page
-   - Wordmark fills 100% of that padded content width via font-size in vw
-   - Meta row, subtitle, buttons all share the same left edge
 ─────────────────────────────────────────── */
-
 .hero {
   background-color: var(--surface-page);
   padding-top: 100px;
@@ -18,7 +11,6 @@
   width: 100%;
   max-width: 840px;
   margin: 0 auto;
-  margin-top: 7vw;
   padding: 0 var(--space-24);
   box-sizing: border-box;
 }
@@ -37,7 +29,6 @@
   font-weight: 800;
   color: var(--text-default);
   margin: 0;
-  margin-left: 3px;
 }
 
 .hero-meta-email {
@@ -47,15 +38,11 @@
   text-decoration: none;
 }
 
-.hero-meta-email:hover {
-  color: var(--action-primary);
-}
+.hero-meta-email:hover { color: var(--action-primary); }
 
 /* ── Wordmark ──
-   Design system spec: Humane Bold / 412px / Auto line height / +2% tracking
-   Base size 412px is designed for the 840px desktop layout.
-   412 / 840 = 49vw — so font-size: 49vw fills the same proportion
-   at any viewport width. clamp sets a floor for tiny screens.
+   412px base at 840px viewport = 49vw.
+   Scales down proportionally on all screen sizes.
 */
 .hero-wordmark {
   font-family: 'HumaneBold', sans-serif;
@@ -70,15 +57,10 @@
   display: block;
 }
 
-/* ── Subtitle ──
-   Must sit flush below the wordmark and span the same full width.
-   "A GOOD DESIGN STARTS BY LISTENING, NOT SKETCHING" in Inter Bold
-   fills ~840px at font-size ≈ 22px → 22/840 = 2.62vw.
-   white-space: nowrap keeps it on one line at any size.
-*/
+/* ── Subtitle ── */
 .hero-subtitle {
   font-family: 'Inter', sans-serif;
-  font-size: clamp(16px, 3.2vw, 28px);
+  font-size: clamp(10px, 3.2vw, 28px);
   font-weight: 700;
   color: var(--text-default);
   letter-spacing: 0.02em;
@@ -116,9 +98,7 @@
   white-space: nowrap;
 }
 
-.btn-primary:hover {
-  background-color: var(--action-primary-hover);
-}
+.btn-primary:hover { background-color: var(--action-primary-hover); }
 
 .btn-secondary {
   display: inline-flex;
@@ -139,9 +119,7 @@
   white-space: nowrap;
 }
 
-.btn-secondary:hover {
-  opacity: 0.82;
-}
+.btn-secondary:hover { opacity: 0.82; }
 
 .btn-icon {
   display: inline-flex;
@@ -149,36 +127,60 @@
   flex-shrink: 0;
 }
 
-/* ── Responsive ── */
+/* ── Hero responsive ── */
 @media (max-width: 768px) {
   .hero {
     padding-top: 90px;
-    padding-bottom: 48px;
+    padding-bottom: 40px;
   }
+
+  /* Fill the content box edge-to-edge just like desktop.
+     Content width = 100vw - 48px (24px each side).
+     Ratio = 840/412 = 2.04 → font-size = content / 2.04 */
+  .hero-wordmark {
+    font-size: calc((100vw - 48px) / 2.04);
+  }
+
   .hero-meta-role,
   .hero-meta-email { font-size: 0.75rem; }
-  .hero-subtitle   { font-size: 0.65rem; }
+}
+
+@media (max-width: 600px) {
+  .hero-subtitle {
+    white-space: normal;
+    font-size: clamp(10px, 3.2vw, 20px);
+    margin-top: 4px;
+    margin-bottom: 16px;
+  }
 }
 
 @media (max-width: 480px) {
   .hero {
-    padding-top: 80px;
-    padding-bottom: 40px;
+    padding-top: 76px;
+    padding-bottom: 32px;
   }
-  .hero-inner      { padding: 0 var(--space-16); }
+
+  .hero-inner { padding: 0 var(--space-16); }
+
+  /* Content width = 100vw - 32px (16px each side) */
+  .hero-wordmark {
+    font-size: calc((100vw - 32px) / 2.04);
+  }
+
   .hero-meta-role,
-  .hero-meta-email { font-size: 0.65rem; }
-  .hero-subtitle   { font-size: 0.58rem; }
+  .hero-meta-email { font-size: 0.62rem; }
+
+  .hero-actions  { gap: 8px; }
+
   .btn-primary,
-  .btn-secondary   { font-size: 0.75rem; height: 34px; padding: 0 14px; }
+  .btn-secondary { font-size: 0.75rem; height: 34px; padding: 0 14px; gap: 6px; }
 }
 
 /* ───────────────────────────────────────────
    PROJECT LIST
 ─────────────────────────────────────────── */
 .projects-section {
-  padding: var(--space-100) 0 var(--space-80);
-  margin-top: 10vw;
+  padding: var(--space-80) 0;
 }
 
 .section-label {
@@ -199,16 +201,14 @@
   margin: 0;
 }
 
-.section-label-line {
-  display: none;
-}
+.section-label-line { display: none; }
 
 .project-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--space-40);
   align-items: center;
-  margin-bottom: var(--space-80);
+  margin-bottom: var(--space-64);
 }
 
 .project-row:last-child { margin-bottom: 0; }
@@ -234,7 +234,7 @@
 
 .project-heading {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: clamp(1.4rem, 2.5vw, 2.5rem);
+  font-size: clamp(1.3rem, 2.5vw, 2.2rem);
   font-weight: 800;
   color: var(--text-default);
   margin: 0 0 var(--space-12) 0;
@@ -344,48 +344,55 @@
   user-select: none;
 }
 
-.project-media-link {
-  display: block;
-  text-decoration: none;
-}
+.project-media-link { display: block; text-decoration: none; }
 
-@media (max-width: 900px) {
+/* Stack project rows on tablet and below */
+@media (max-width: 840px) {
   .project-row {
     grid-template-columns: 1fr;
-    gap: var(--space-24);
-    margin-bottom: var(--space-64);
+    gap: var(--space-20);
+    margin-bottom: var(--space-48, 48px);
   }
 
   .project-row--alt .project-row-copy,
   .project-row--alt .project-row-media { order: unset; }
 
+  /* Copy always first, image second */
   .project-row-media { order: 2; }
   .project-row-copy  { order: 1; }
 }
 
 @media (max-width: 600px) {
   .projects-section { padding: var(--space-64) 0; }
-  .project-meta { grid-template-columns: 1fr 1fr; }
+  .project-meta     { grid-template-columns: 1fr 1fr; }
+  .project-heading  { font-size: clamp(1.2rem, 5vw, 1.6rem); }
+  .project-desc     { font-size: 0.84rem; }
+}
+
+@media (max-width: 480px) {
+  .projects-section { padding: var(--space-40) 0; }
+  .project-meta     { grid-template-columns: 1fr 1fr; gap: var(--space-12) var(--space-10); }
+  .project-action   { font-size: 0.78rem; height: 34px; padding: 0 14px; }
 }
 
 /* ───────────────────────────────────────────
    ABOUT / RÉSUMÉ
 ─────────────────────────────────────────── */
 .about-section {
-  padding: var(--space-100) 0;
+  padding: var(--space-80) 0;
   border-top: 1px solid var(--border);
 }
 
 .about-grid {
   display: grid;
-  grid-template-columns: 1fr 400px;
+  grid-template-columns: 1fr 380px;
   gap: var(--space-64);
   align-items: start;
 }
 
 .about-heading {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: clamp(1.3rem, 2.5vw, 1.5rem);
+  font-size: clamp(1.2rem, 2.5vw, 1.5rem);
   font-weight: 800;
   color: var(--text-default);
   margin: 0 0 var(--space-16) 0;
@@ -393,7 +400,7 @@
 
 .about-bio {
   font-family: 'Inter', sans-serif;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   color: var(--text-muted);
   line-height: 1.7;
   margin: 0 0 var(--space-32) 0;
@@ -401,7 +408,7 @@
 
 .skills-heading {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 700;
   color: var(--text-default);
   text-transform: uppercase;
@@ -430,11 +437,9 @@
   white-space: nowrap;
 }
 
-.skill-chip svg {
-  flex-shrink: 0;
-  opacity: 0.9;
-}
+.skill-chip svg { flex-shrink: 0; opacity: 0.9; }
 
+/* Résumé panel */
 .resume-panel {
   background-color: var(--surface-panel);
   border-radius: var(--radius-control);
@@ -472,6 +477,7 @@
   justify-content: space-between;
   align-items: baseline;
   gap: var(--space-8);
+  flex-wrap: wrap;
 }
 
 .resume-entry-name {
@@ -519,7 +525,7 @@
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  gap: var(--space-24);
+  gap: var(--space-16);
 }
 
 .resume-cert-name {
@@ -547,17 +553,27 @@
   text-align: right;
 }
 
-.resume-divider {
-  display: none;
-}
+.resume-divider { display: none; }
 
-@media (max-width: 900px) {
+/* Stack about grid on tablet */
+@media (max-width: 840px) {
   .about-grid {
     grid-template-columns: 1fr;
     gap: var(--space-40);
   }
+
+  .resume-panel { max-width: 100%; }
 }
 
 @media (max-width: 600px) {
-  .about-section { padding: var(--space-64) 0; }
+  .about-section  { padding: var(--space-64) 0; }
+  .about-bio      { font-size: 0.84rem; }
+  .resume-panel   { padding: var(--space-20); }
+}
+
+@media (max-width: 480px) {
+  .about-section  { padding: var(--space-40) 0; }
+  .skill-chip     { font-size: 0.7rem; height: 26px; padding: 0.25rem 0.65rem; }
+  .resume-entry-name { font-size: 0.85rem; }
+  .resume-cert-item  { gap: var(--space-10); }
 }
